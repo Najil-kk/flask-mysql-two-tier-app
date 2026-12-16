@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = 'najil123'
+        IMAGE_NAME = 'najil123/flask-mysql-notes'
         DOCKER_CREDENTIALS_ID = 'dockerhub-creds'
     }
 
