@@ -1,11 +1,4 @@
-// Employee Management System - Jenkins Declarative Pipeline
-//
-// Jenkins credentials required (Manage Jenkins > Credentials > Global):
-//   dockerhub-creds : "Username with password"  (Docker Hub username + Docker Hub access token)
-//   ec2-ssh-key     : "SSH Username with private key"  (username: ubuntu, private key: your EC2 .pem)
-//   ec2-host        : "Secret text"                    (EC2 public IP or DNS name)
-//   ems-env-file    : "Secret file"                    (your production .env file - see README)
-// No password, key or secret is stored in this repository.
+
 
 pipeline {
     agent any
